@@ -147,6 +147,22 @@ export function listNotes(category?: string): NoteEntry[] {
     : db().prepare(`SELECT ${COLS} FROM posts WHERE kind='note' ORDER BY title`).all();
   return rows.map(toNote);
 }
+/**
+ * 列表排序：置顶（后台勾选「置顶亮星」）优先，组内仍按日期倒序。
+ * ★ 只给列表页用；文章页的「上一篇/下一篇」要保持纯时间顺序，不能走这个。
+ */
+export function sortNotesForList(notes: NoteEntry[]): NoteEntry[] {
+  return [...notes].sort((a, b) => {
+    const pa = a.data.pinned ? 1 : 0;
+    const pb = b.data.pinned ? 1 : 0;
+    if (pa !== pb) return pb - pa;
+    const ta = a.data.date?.getTime() ?? 0;
+    const tb = b.data.date?.getTime() ?? 0;
+    if (ta !== tb) return tb - ta;
+    return a.id.localeCompare(b.id);
+  });
+}
+
 export function getNote(id: string): NoteEntry | undefined {
   const [cat, ...rest] = id.split("/");
   const slug = rest.join("/");

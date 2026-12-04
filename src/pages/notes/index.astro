@@ -4,14 +4,13 @@ import NebulaBand from "../../components/NebulaBand.astro";
 import MiniGalaxy from "../../components/MiniGalaxy.astro";
 import { PROJECT_COLOR, assignClusterColors } from "../../config";
 import { categoryRegistry } from "../../lib/category-meta";
-import { listNotes } from "../../lib/posts";
+import { listNotes, sortNotesForList } from "../../lib/posts";
 import { tagLabel } from "../../lib/tags";
 
 // 分类元信息（后台可配 label/desc/color/shape）：代码默认值 + 注册表逐字段覆盖
 const CATS = categoryRegistry();
-const notes = listNotes().sort(
-  (a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0),
-);
+// 置顶优先，其余按日期倒序（与专题页同函数，避免两处排序漂移）
+const notes = sortNotesForList(listNotes());
 
 // 专题 = 首页星团：按目录分类分组，与首页星团一一对应
 const catOf = (id: string) => (id.includes("/") ? id.split("/")[0] : "未分类");
