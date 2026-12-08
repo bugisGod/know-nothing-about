@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+  <rect width="1200" height="460" fill="#f8fafc"/>
+  <text x="60" y="58" font-family="sans-serif" font-size="30" font-weight="bold" fill="#0f172a">三个基本件，搭出所有形态</text>
+  <text x="60" y="92" font-family="sans-serif" font-size="19" fill="#64748b">Pipeline · Record library · Knowledge bundle · Context map · System map，都是它们的配方</text>
+
+  <!-- Sequence -->
+  <g font-family="sans-serif">
+    <rect x="60" y="120" width="350" height="290" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="235" cy="180" r="34" fill="#f59e0b"/>
+    <text x="235" y="192" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">1→2→3</text>
+    <text x="235" y="252" font-size="26" font-weight="bold" fill="#0f172a" text-anchor="middle">序列 Sequence</text>
+    <text x="235" y="290" font-size="18" fill="#475569" text-anchor="middle">编号文件夹：每一步的输出</text>
+    <text x="235" y="318" font-size="18" fill="#475569" text-anchor="middle">就是下一步的输入</text>
+    <text x="235" y="356" font-size="18" fill="#92400e" text-anchor="middle">01_选题 → 02_草稿 → 03_校对</text>
+    <text x="235" y="384" font-size="18" fill="#92400e" text-anchor="middle">顺序写在名字里</text>
+  </g>
+
+  <!-- Shelf -->
+  <g font-family="sans-serif">
+    <rect x="425" y="120" width="350" height="290" rx="14" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="2"/>
+    <circle cx="600" cy="180" r="34" fill="#0ea5e9"/>
+    <text x="600" y="192" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">▦</text>
+    <text x="600" y="252" font-size="26" font-weight="bold" fill="#0f172a" text-anchor="middle">货架 Shelf</text>
+    <text x="600" y="290" font-size="18" fill="#475569" text-anchor="middle">一堆形状相同的文件：</text>
+    <text x="600" y="318" font-size="18" fill="#475569" text-anchor="middle">记录、客户、会话……</text>
+    <text x="600" y="356" font-size="18" fill="#0c4a6e" text-anchor="middle">每个文件都从同一模板</text>
+    <text x="600" y="384" font-size="18" fill="#0c4a6e" text-anchor="middle">复制出来</text>
+  </g>
+
+  <!-- Catalog -->
+  <g font-family="sans-serif">
+    <rect x="790" y="120" width="350" height="290" rx="14" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+    <circle cx="965" cy="180" r="34" fill="#22c55e"/>
+    <text x="965" y="192" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">☰</text>
+    <text x="965" y="252" font-size="26" font-weight="bold" fill="#0f172a" text-anchor="middle">目录 Catalog</text>
+    <text x="965" y="290" font-size="18" fill="#475569" text-anchor="middle">只指向下层、不存内容</text>
+    <text x="965" y="318" font-size="18" fill="#475569" text-anchor="middle">的小文件</text>
+    <text x="965" y="356" font-size="18" fill="#14532d" text-anchor="middle">AGENTS.md · CONTEXT.md</text>
+    <text x="965" y="384" font-size="18" fill="#14532d" text-anchor="middle">生成的索引与关系图</text>
+  </g>
+
+  <text x="60" y="442" font-family="sans-serif" font-size="16" fill="#94a3b8">来源：RinDig / icm-architect，SKILL.md「Three primitives」</text>
+</svg>

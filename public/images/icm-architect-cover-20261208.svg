@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#f59e0b"/>
+
+  <!-- Title -->
+  <text x="60" y="86" font-family="sans-serif" font-size="52" font-weight="bold" fill="#f8fafc">icm-architect</text>
+  <text x="60" y="132" font-family="sans-serif" font-size="26" fill="#94a3b8">文件夹结构，就是 Agent 的架构</text>
+
+  <!-- Left: folder tree panel -->
+  <rect x="60" y="165" width="620" height="410" rx="14" fill="#0b1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="88" y="205" font-family="monospace" font-size="21" fill="#fbbf24">▾ my-workspace/</text>
+  <g font-family="monospace" font-size="19" fill="#cbd5e1">
+    <text x="88" y="242">├── <tspan fill="#7dd3fc">AGENTS.md</tspan>            <tspan fill="#64748b">入口：我在哪，去哪</tspan></text>
+    <text x="88" y="276">├── 01_选题/</text>
+    <text x="88" y="306">│   ├── CONTEXT.md</text>
+    <text x="88" y="336">│   └── output/</text>
+    <text x="88" y="366">├── 02_草稿/</text>
+    <text x="88" y="396">│   ├── CONTEXT.md</text>
+    <text x="88" y="426">│   └── output/  → 03_校对 的输入</text>
+    <text x="88" y="456">├── 03_校对/</text>
+    <text x="88" y="486">│   ├── CONTEXT.md</text>
+    <text x="88" y="516">│   └── <tspan fill="#4ade80">check.md ✓ pass</tspan></text>
+    <text x="88" y="546">├── _shared/           <tspan fill="#64748b">工厂：规则与模板</tspan></text>
+    <text x="88" y="576">└── _tools/            <tspan fill="#64748b">脚本：links.py</tspan></text>
+  </g>
+
+  <!-- Right: three primitives -->
+  <g font-family="sans-serif">
+    <rect x="720" y="165" width="420" height="120" rx="12" fill="#1e293b" stroke="#334155"/>
+    <text x="748" y="208" font-size="24" font-weight="bold" fill="#fbbf24">序列 Sequence</text>
+    <text x="748" y="242" font-size="18" fill="#cbd5e1">编号文件夹管顺序：上一步的</text>
+    <text x="748" y="266" font-size="18" fill="#cbd5e1"> output，就是下一步的输入</text>
+
+    <rect x="720" y="305" width="420" height="120" rx="12" fill="#1e293b" stroke="#334155"/>
+    <text x="748" y="348" font-size="24" font-weight="bold" fill="#7dd3fc">货架 Shelf</text>
+    <text x="748" y="382" font-size="18" fill="#cbd5e1">一堆同形文件：每条记录都</text>
+    <text x="748" y="406" font-size="18" fill="#cbd5e1">从同一个模板复制出来</text>
+
+    <rect x="720" y="445" width="420" height="120" rx="12" fill="#1e293b" stroke="#334155"/>
+    <text x="748" y="488" font-size="24" font-weight="bold" fill="#4ade80">目录 Catalog</text>
+    <text x="748" y="522" font-size="18" fill="#cbd5e1">只指向下层、不存内容：</text>
+    <text x="748" y="546" font-size="18" fill="#cbd5e1">AGENTS.md 与索引就是目录</text>
+  </g>
+
+  <text x="60" y="612" font-family="sans-serif" font-size="16" fill="#64748b">RinDig / icm-architect · Interpretable Context Methodology · MIT</text>
+</svg>
